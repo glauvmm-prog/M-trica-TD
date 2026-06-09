@@ -1,0 +1,6 @@
+{
+  "name": "Otimizador de Conversão - Joalheria",
+  "description": "Sistema completo para loja de joias personalizada, focado em reduzir taxas de desistência através de análise de funis, indicadores chave (KPIs) e gerenciamento de planos de ação integrados à jornada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
